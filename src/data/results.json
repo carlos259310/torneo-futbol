@@ -8,8 +8,7 @@
       "homeScore": 0,
       "awayScore": 2,
       "status": "Finalizado",
-     "scorers": [
-      ],
+      "scorers": [],
       "strengths": [
         "Equipo fue superior al rival durante gran parte del partido",
         "Con el hermano de Fernando y Fabián se dio otra dimanica de juego con más tenencia de balón y juego asociativo"
@@ -20,15 +19,15 @@
         "En el primer gol del rival estaba solo 1 jugador defendiendo"
       ]
     },
-        {
+    {
       "id": 2,
       "date": "2026-10-25",
       "homeTeam": "Tránsito de Girón",
-      "awayTeam": "Escula Baron",
+      "awayTeam": "Escuela Baron",
       "homeScore": 1,
       "awayScore": 3,
       "status": "Finalizado",
-     "scorers": [
+      "scorers": [
         {
           "playerId": "8",
           "goals": 1
@@ -46,8 +45,7 @@
         "Mejorar al actitud y confianza ,tenemos jugadores habilidosos y con buen juego asociativo"
       ]
     },
-    
-       {
+    {
       "id": 3,
       "date": "2026-11-15",
       "homeTeam": "Tránsito de Girón",
@@ -55,7 +53,7 @@
       "homeScore": 4,
       "awayScore": 3,
       "status": "Finalizado",
-     "scorers": [
+      "scorers": [
         {
           "playerId": "13",
           "goals": 2
@@ -75,17 +73,17 @@
         "Jhon y juan Duarte aportaron con 1 gol",
         "Carlos Daniel cascó y lo cascarón pero no se dejó intimidar, ni peleó y aportó en defensa",
         "Fernando Junior mostró buena actitud y liderazgo a pesar de los errores en el primer gol",
-         "Se mejoró en la rotación de los jugadores,pero aún debe organizar mejor ese tema ",
-        "Harold aportó con liderazgo y juego asociativo",  
-         "Gregorio y Marcos aportaron como veteranos lo mejor que pudieron con actitud y garra"
-        ],
+        "Se mejoró en la rotación de los jugadores,pero aún debe organizar mejor ese tema ",
+        "Harold aportó con liderazgo y juego asociativo",
+        "Gregorio y Marcos aportaron como veteranos lo mejor que pudieron con actitud y garra"
+      ],
       "improvements": [
         "Ferando Jr tuvo corresponsabilidad en el primer gol del rival, pero se redimió con una buena actuación",
         "Definición, a pesar de ganar no se concretaron varias oportunidades de gol",
         "Desconcentraciones defensivas, el rival marcó 3 goles que se pudieron evitar "
       ]
     },
-        {
+    {
       "id": 4,
       "date": "2026-11-15",
       "homeTeam": "Tránsito de Girón",
@@ -93,12 +91,11 @@
       "homeScore": 1,
       "awayScore": 1,
       "status": "Finalizado",
-     "scorers": [
+      "scorers": [
         {
           "playerId": "4",
           "goals": 1
         }
- 
       ],
       "strengths": [
         "El equipo tuvo actitud, corrió bastante y empató al final ",
@@ -107,12 +104,42 @@
         "Fernando Jr se mostró más seguro y cumplió cuando fue requerido",
         "Carlos Medina ,Don Cristian y Gregorio defendieron muy bien además cumplieron  defensivamente a pesar del error en el primer gol",
         "Fabian aporto bastante en la creación de juego "
-       ],
+      ],
       "improvements": [
-    "El gol del rival fue un descuido tonto en la defensa , no pueden marcarnos goles así",
-    "Harold y Fabián discutieron siendo jugadores importantes y habilidosos deben tener mejor comunicación"
-        ,"Definición , se deben concretar las oportunidades de gol que se generen"
-  ]
+        "El gol del rival fue un descuido tonto en la defensa , no pueden marcarnos goles así",
+        "Harold y Fabián discutieron siendo jugadores importantes y habilidosos deben tener mejor comunicación",
+        "Definición , se deben concretar las oportunidades de gol que se generen"
+      ]
+    },
+    {
+      "id": 5,
+      "date": "2026-11-22",
+      "homeTeam": "Tránsito de Girón",
+      "awayTeam": "CDA Lebrija",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "Finalizado",
+      "scorers": [
+        {
+          "playerId": "8",
+          "goals": 2
+        }
+      ],
+      "strengths": [
+        "El equipo tuvo actitud, corrió bastante y remontó un marcador adverso aún sin tener cambios",
+        "Jhon anotó los dos goles del equipo, hizo las difíciles",
+        "Ronal aportó más en marcación y recuperación de balón, además de juego asociativo",
+        "Fernando Jr se mostró seguro y cumplió cuando fue requerido",
+        "Javier y Juan Almeida aportaron a la creación de juego",
+        "Carlos Daniel aportó en defensa y recuperación de balón",
+        "Le ganamos a un rival que el torneo pasado nos ganó los dos partidos"
+      ],
+      "improvements": [
+        "Carlos Daniel llegó tarde afectando al equipo ya que en el primer gol teníamos un jugador menos en cancha, debemos ser más responsables y puntuales ",
+        "Juan Almeida, Javier y Jhon erraron demasiados goles que se pudieron concretar, debemos mejorar la definición",
+        "Por momentos el equipo se desordenó mucho defensivamente",
+        "A pesar de que avisaron que no podían ir, solo fueron 6 personas al partido, debe haber al menos un cambio"
+      ]
     }
   ]
 }
