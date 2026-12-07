@@ -1,14 +1,14 @@
 {
   "torneo": "C.E.A",
-  "ultima_actualizacion": "23/11/2026",
+  "ultima_actualizacion": "29/11/2026",
   "tabla_posiciones": [
-    { "equipo": "Auto Oriente - Cda el Molino", "pj": 5, "pg": 4, "pe": 0, "pp": 1, "gf": 18, "gc": 9,  "dg": 9,   "puntos": 12 },
-    { "equipo": "CDA Tecnofull - CDA La 27",   "pj": 5, "pg": 4, "pe": 0, "pp": 1, "gf": 21, "gc": 15, "dg": 6,   "puntos": 12 },
-    { "equipo": "Escuela Baron",                "pj": 6, "pg": 3, "pe": 0, "pp": 3, "gf": 23, "gc": 24, "dg": -1,  "puntos": 9 },
-    { "equipo": "CNT Principal",                "pj": 5, "pg": 2, "pe": 1, "pp": 2, "gf": 18, "gc": 15, "dg": 3,   "puntos": 7 },
-    { "equipo": "Auto Giron",                   "pj": 4, "pg": 2, "pe": 0, "pp": 2, "gf": 11, "gc": 12, "dg": -1,  "puntos": 6 },
-    { "equipo": "CMR Lebrija",                  "pj": 5, "pg": 1, "pe": 1, "pp": 3, "gf": 14, "gc": 13, "dg": 1,   "puntos": 4 },
-    { "equipo": "Transito de Giron",            "pj": 4, "pg": 1, "pe": 1, "pp": 2, "gf": 7,  "gc": 9,  "dg": -2,  "puntos": 4 },
-    { "equipo": "Gestoria Bucaramanga",         "pj": 4, "pg": 0, "pe": 1, "pp": 3, "gf": 3,  "gc": 18, "dg": -15, "puntos": 1 }
+    { "equipo": "Auto Oriente - CDA El Molino", "pj": 7, "pg": 6, "pe": 0, "pp": 1, "gf": 23, "gc": 9,  "dg": 14,  "puntos": 18 },
+    { "equipo": "CDA Tecnofull - CDA La 27",    "pj": 7, "pg": 4, "pe": 1, "pp": 2, "gf": 26, "gc": 19, "dg": 7,   "puntos": 13 },
+    { "equipo": "CNT Principal",                "pj": 7, "pg": 4, "pe": 1, "pp": 2, "gf": 25, "gc": 20, "dg": 5,   "puntos": 13 },
+    { "equipo": "Tránsito de Girón",            "pj": 7, "pg": 4, "pe": 1, "pp": 2, "gf": 15, "gc": 14, "dg": 1,   "puntos": 13 },
+    { "equipo": "Escuela Baron",                "pj": 7, "pg": 3, "pe": 0, "pp": 4, "gf": 25, "gc": 29, "dg": -4,  "puntos": 9 },
+    { "equipo": "CMR Lebrija",                  "pj": 7, "pg": 2, "pe": 1, "pp": 4, "gf": 20, "gc": 17, "dg": 3,   "puntos": 7 },
+    { "equipo": "Auto Girón",                   "pj": 7, "pg": 2, "pe": 0, "pp": 5, "gf": 14, "gc": 16, "dg": -2,  "puntos": 6 },
+    { "equipo": "Gestoria Bucaramanga",         "pj": 7, "pg": 0, "pe": 2, "pp": 5, "gf": 6,  "gc": 22, "dg": -16, "puntos": 2 }
   ]
 }

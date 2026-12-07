@@ -140,6 +140,61 @@
         "Por momentos el equipo se desordenó mucho defensivamente",
         "A pesar de que avisaron que no podían ir, solo fueron 6 personas al partido, debe haber al menos un cambio"
       ]
+    },
+    {
+      "id": 6,
+      "date": "2026-11-29",
+      "homeTeam": "Tránsito de Girón",
+      "awayTeam": "CDA La 27 Tecnofull",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "Finalizado",
+      "scorers": [],
+      "strengths": [
+        "El partido se decidio por un problema del equipo rival con el arbitro"
+      ],
+      "improvements": []
+    },
+    {
+      "id": 7,
+      "date": "2026-11-29",
+      "homeTeam": "Tránsito de Girón",
+      "awayTeam": "Auto Girón",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "Finalizado",
+      "scorers": [],
+      "strengths": [
+        "el partido se decidio por w"
+      ],
+      "improvements": []
+    },
+    {
+      "id": 8,
+      "date": "2026-12-06",
+      "phase": "Cuartos de final",
+      "specialMotivation": "La vida es como el fútbol: siempre da revancha.",
+      "specialAnimation": "revenge",
+      "homeTeam": "Tránsito de Girón",
+      "awayTeam": "Escuela Baron",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "Finalizado",
+      "scorers": [
+        {
+          "playerId": "12",
+          "goals": 1
+        }
+      ],
+      "strengths": [
+        "El equipo compitio hasta el final pero no se pudo ganar el partido",
+        "El equipo tuvo actitud, corrió bastante a pesar de tener pocos cambios",
+        "Fernando Jr fue el lider animico del equipo y motivo a sus compañeros a seguir luchando hasta el final"
+      ],
+      "improvements": [
+        "Se jugo mucho al pelotazo y no se busco el juego asociativo",
+        "Faltaron cambios no hubo rotación de jugadores y se noto el cansancio en los últimos minutos"
+      ]
     }
   ]
 }

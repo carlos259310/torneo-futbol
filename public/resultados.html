@@ -38,6 +38,91 @@
         .match-top-row { display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 0.25rem; }
         .match-header { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
         .match-date { font-size: 0.72rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; }
+        .match-date-wrap { display: flex; flex-direction: column; gap: 3px; }
+        .match-phase {
+            color: #d6a632;
+            font-size: 0.68rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+        #quarterfinals-section {
+            display: none;
+            margin-top: 2.5rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid rgba(214,166,50,0.45);
+            scroll-margin-top: 80px;
+        }
+        .playoff-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 1rem;
+            color: var(--text-main);
+            font-size: 1.25rem;
+            font-weight: 800;
+        }
+        .playoff-header i {
+            color: #d6a632;
+        }
+        #quarterfinals-grid {
+            max-width: 680px;
+        }
+        .match-special {
+            border: 1px solid rgba(214,166,50,0.55);
+            box-shadow: 0 8px 28px rgba(214,166,50,0.16);
+            isolation: isolate;
+        }
+        .match-special::before {
+            content: "";
+            position: absolute;
+            inset: -40%;
+            z-index: -1;
+            background: conic-gradient(from 0deg, transparent 0deg, rgba(214,166,50,0.12) 45deg, transparent 90deg, rgba(255,255,255,0.08) 135deg, transparent 180deg);
+            animation: special-glow 8s linear infinite;
+            pointer-events: none;
+        }
+        .match-special-revenge {
+            animation: special-pulse 3.2s ease-in-out infinite;
+        }
+        .motivation-message {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            width: 100%;
+            padding: 10px 12px;
+            border-radius: 8px;
+            background: linear-gradient(135deg,rgba(214,166,50,0.16),rgba(214,166,50,0.05));
+            border: 1px solid rgba(214,166,50,0.28);
+            color: var(--text-main);
+            font-size: 0.78rem;
+            font-weight: 700;
+            line-height: 1.45;
+            text-align: left;
+        }
+        .motivation-message i {
+            color: #d6a632;
+            margin-top: 2px;
+            animation: ball-bounce 2s ease-in-out infinite;
+        }
+        @keyframes special-glow {
+            to { transform: rotate(360deg); }
+        }
+        @keyframes special-pulse {
+            0%, 100% { box-shadow: 0 8px 28px rgba(214,166,50,0.12); }
+            50% { box-shadow: 0 10px 34px rgba(214,166,50,0.28); }
+        }
+        @keyframes ball-bounce {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-3px) rotate(18deg); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .match-special,
+            .match-special::before,
+            .motivation-message i {
+                animation: none;
+            }
+        }
 
         /* Result badge */
         .result-badge { font-size: 0.65rem; font-weight: 800; padding: 2px 8px; border-radius: 20px; letter-spacing: .05em; text-transform: uppercase; }
@@ -271,6 +356,15 @@
                     <i class="fas fa-poll" style="color: var(--primary);"></i> Resultados de los Partidos
                 </h2>
                 <div id="results-grid" class="results-grid"></div>
+            </div>
+
+            <!-- Sección de Cuartos de Final -->
+            <div id="quarterfinals-section">
+                <h2 class="playoff-header">
+                    <i class="fas fa-trophy"></i>
+                    Cuartos de Final
+                </h2>
+                <div id="quarterfinals-grid" class="results-grid"></div>
             </div>
             
             <!-- Sección Goleadores -->

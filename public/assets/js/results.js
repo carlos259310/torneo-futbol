@@ -153,8 +153,12 @@ function renderPositionsTable(data) {
 // ─── Render: Match Cards ──────────────────────────────────────────────────────
 function renderResults(matches) {
     const grid = document.getElementById('results-grid');
-    if (!grid) return;
+    const playoffGrid = document.getElementById('quarterfinals-grid');
+    const playoffSection = document.getElementById('quarterfinals-section');
+    if (!grid || !playoffGrid || !playoffSection) return;
     grid.innerHTML = '';
+    playoffGrid.innerHTML = '';
+    playoffSection.style.display = 'none';
 
     if (!matches.length) {
         grid.innerHTML = buildEmptyState(
@@ -163,6 +167,17 @@ function renderResults(matches) {
             'Los resultados se mostrarán aquí después del primer partido.'
         );
         return;
+    }
+
+    const regularMatches = matches.filter(match => match.phase !== 'Cuartos de final');
+    const quarterfinalMatches = matches.filter(match => match.phase === 'Cuartos de final');
+
+    if (!regularMatches.length) {
+        grid.innerHTML = buildEmptyState(
+            'fa-calendar-plus',
+            'Sin partidos de fase regular',
+            'Los resultados de fase regular aparecerán aquí.'
+        );
     }
 
     matches.forEach(match => {
@@ -176,12 +191,16 @@ function renderResults(matches) {
                 : '<span class="result-badge loss-badge">Derrota</span>';
 
         const card = document.createElement('div');
-        card.className = `match-card ${resultClass}`;
+        const specialClass = match.specialAnimation ? ` match-special match-special-${match.specialAnimation}` : '';
+        card.className = `match-card ${resultClass}${specialClass}`;
 
         card.innerHTML = `
             <div class="match-header">
                 <div class="match-top-row">
-                    <span class="match-date">${formatDate(match.date)}</span>
+                    <div class="match-date-wrap">
+                        ${match.phase ? `<span class="match-phase">${match.phase}</span>` : ''}
+                        <span class="match-date">${formatDate(match.date)}</span>
+                    </div>
                     ${badge}
                 </div>
                 <div class="scoreboard">
@@ -192,6 +211,12 @@ function renderResults(matches) {
                     <span class="team">${match.awayTeam}</span>
                 </div>
                 <span class="match-status">${match.status}</span>
+                ${match.specialMotivation ? `
+                    <div class="motivation-message" role="note">
+                        <i class="fas fa-futbol"></i>
+                        <span>${match.specialMotivation}</span>
+                    </div>
+                ` : ''}
             </div>
             <div class="match-details">
                 ${buildScorerChips(match.scorers)}
@@ -232,8 +257,16 @@ function renderResults(matches) {
             card.querySelector('.toggle-text').textContent = expanded ? 'Ver detalles' : 'Ocultar';
         };
 
-        grid.appendChild(card);
+        if (match.phase === 'Cuartos de final') {
+            playoffGrid.appendChild(card);
+        } else {
+            grid.appendChild(card);
+        }
     });
+
+    if (quarterfinalMatches.length) {
+        playoffSection.style.display = 'block';
+    }
 }
 
 function buildEmptyState(icon, title, copy) {
